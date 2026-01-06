@@ -9,7 +9,8 @@ name: Check In
 
 on:
   workflow_dispatch:
-
+  schedule:
+    - cron: "0 */2 * * *"
 jobs:
   del_runs:
     runs-on: ubuntu-latest
